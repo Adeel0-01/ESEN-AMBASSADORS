@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ESEN EMBASSADORS</title>
+    <meta name="description" content="Page officielle avec liens vers Instagram, Facebook et TikTok. Design moderne avec animations." />
+    <meta property="og:title" content="Ma Marque — Liens Officiels" />
+    <meta property="og:description" content="Retrouvez tous nos liens officiels ici." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="" />
+    <meta name="theme-color" content="#0ea5e9" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg1: #0ea5e9; /* sky-500 */
+        --bg2: #8b5cf6; /* violet-500 */
+        --bg3: #f43f5e; /* rose-500 */
+        --glass: rgba(255, 255, 255, 0.08);
+        --glass-strong: rgba(255, 255, 255, 0.14);
+        --border: rgba(255,255,255,0.2);
+        --text: #f8fafc; /* slate-50 */
+        --muted: #cbd5e1; /* slate-300 */
+        --accent: #22d3ee; /* cyan-400 */
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; }
+      body {
+        margin: 0; font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        color: var(--text);
+        background: radial-gradient(1200px 800px at 10% 10%, rgba(255,255,255,0.1), transparent),
+                    radial-gradient(1200px 800px at 90% 20%, rgba(255,255,255,0.08), transparent),
+                    linear-gradient(120deg, var(--bg1), var(--bg2), var(--bg3));
+        background-size: 300% 300%;
+        animation: gradientShift 18s ease infinite;
+      }
+      @keyframes gradientShift {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .wrap { min-height: 100%; display: grid; grid-template-rows: auto 1fr auto; }
+      header { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 20px 24px; }
+      .brand { display: flex; align-items: center; gap: 12px; }
+      .logo { width: 44px; height: 44px; border-radius: 14px; background: conic-gradient(from 180deg at 50% 50%, var(--bg1), var(--bg2), var(--bg3), var(--bg1)); box-shadow: 0 8px 30px rgba(0,0,0,0.25), inset 0 0 30px rgba(255,255,255,0.15); }
+      .title { font-weight: 800; letter-spacing: 0.2px; font-size: 1.1rem; }
+      .badge { font-size: 12px; padding: 6px 10px; border-radius: 999px; background: var(--glass); border: 1px solid var(--border); backdrop-filter: blur(8px); color: var(--muted); }
+
+      .hero { display: grid; place-items: center; padding: 40px 18px 28px; }
+      .card {
+        width: min(720px, 92vw); border-radius: 22px; background: var(--glass); border: 1px solid var(--border); backdrop-filter: blur(14px);
+        box-shadow: 0 20px 80px rgba(0,0,0,0.35);
+        padding: 28px; position: relative; overflow: hidden;
+      }
+      .shine { position: absolute; inset: 0; background: radial-gradient(800px 300px at -10% -10%, rgba(255,255,255,0.15), transparent 40%), radial-gradient(800px 300px at 110% 110%, rgba(255,255,255,0.12), transparent 40%); pointer-events: none; }
+      .headline { text-align: center; font-size: clamp(28px, 5.5vw, 48px); line-height: 1.05; font-weight: 800; margin: 6px 0 12px; letter-spacing: -0.02em; }
+      .sub { text-align: center; color: var(--muted); font-size: clamp(14px, 2.5vw, 17px); margin-bottom: 18px; }
+
+      .links { display: grid; gap: 14px; margin: 20px 0 10px; }
+      @media (min-width: 560px) { .links { grid-template-columns: repeat(3, 1fr); } }
+
+      .btn {
+        display: flex; align-items: center; justify-content: center; gap: 10px;
+        padding: 14px 16px; font-weight: 700; text-decoration: none; color: var(--text);
+        border: 1px solid var(--border); background: linear-gradient(180deg, rgba(255,255,255,0.08), rgba(255,255,255,0.04));
+        border-radius: 16px; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.22);
+      }
+      .btn:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(0,0,0,0.28); background: var(--glass-strong); }
+      .btn small { font-weight: 600; opacity: 0.9; }
+
+      .fb svg, .ig svg, .tt svg { width: 22px; height: 22px; }
+      .ig { border-color: rgba(255,255,255,0.3); }
+
+      .grid { margin-top: 18px; display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+      .feature { padding: 14px; border: 1px solid var(--border); border-radius: 14px; background: rgba(255,255,255,0.06); display: flex; gap: 12px; align-items: start; }
+      .feature b { display: block; margin-bottom: 2px; }
+      .dot { width: 10px; height: 10px; border-radius: 999px; margin-top: 6px; background: var(--accent); box-shadow: 0 0 18px var(--accent); }
+
+      footer { padding: 18px; text-align: center; color: var(--muted); font-size: 13px; }
+      .credits a { color: var(--text); opacity: 0.9; text-decoration: none; border-bottom: 1px dashed rgba(255,255,255,0.3); }
+
+      /* Reveal animation */
+      .reveal { opacity: 0; transform: translateY(10px); transition: opacity .6s ease, transform .6s ease; }
+      .reveal.show { opacity: 1; transform: translateY(0); }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="" aria-hidden="true" ><img src="logo.png" alt="ESEN Embassadors Logo" width="50px"></div>
+          <div>
+              
+            <div class="title">ESEN EMBASSADORS</div>
+            
+          </div>
+        </div>
+        
+      </header>
+
+      <main class="hero">
+        <div class="card reveal">
+              
+
+
+          <div class="shine"></div>
+          <h1 class="headline">Retrouvez-nous partout🌍</h1>
+          <p class="sub">Accédez directement à nos pages Instagram, Facebook et TikTok ✨</p>
+
+          <div id="socials" class="links">
+            <a class="btn fb" href="https://www.facebook.com/EsenAmbassadors" target="_blank" rel="noopener">
+              <!-- Facebook icon -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.48 17.52 2 11.94 2 6.36 2 1.88 6.48 1.88 12.06c0 5.03 3.68 9.2 8.49 9.94v-7.03H7.9v-2.9h2.47V9.67c0-2.45 1.46-3.8 3.7-3.8 1.07 0 2.2.19 2.2.19v2.41h-1.24c-1.22 0-1.6.76-1.6 1.54v1.85h2.72l-.43 2.9h-2.29V22c4.8-.74 8.48-4.91 8.48-9.94Z"/></svg>
+              Facebook 
+            </a>
+            <a class="btn ig" href=https://www.instagram.com/esen.ambassadors target="_blank" rel="noopener">
+              <!-- Instagram icon -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Zm0 2a3.5 3.5 0 1 0 .001 7.001A3.5 3.5 0 0 0 12 9.5Zm5.75-2.25a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 0 1 2.5 0Z"/></svg>
+              Instagram
+            </a>
+            <a class="btn tt" href=https://www.tiktok.com/@esen_ambassadors target="_blank" rel="noopener">
+              <!-- TikTok icon -->
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.25 8.07a7.6 7.6 0 0 1-4.79-1.65v7.4a6.43 6.43 0 1 1-5.47-6.38v2.66a3.78 3.78 0 1 0 2.81 3.64V2.75h2.34a5.27 5.27 0 0 0 5.11 4.02v1.3Z"/></svg>
+              TikTok 
+            </a>
+          </div>
+
+        </div>
+      </main>
+
+      <footer>
+        <div class="credits">© <span id="year"></span> ESEN EMBASSADORS <a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'})"></a></div>
+      </footer>
+    </div>
+
+    <script>
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Simple reveal on scroll
+      const onScroll = () => {
+        document.querySelectorAll('.reveal').forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight - 60) el.classList.add('show');
+        });
+      };
+      document.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    </script>
+  </body>
+</html>
